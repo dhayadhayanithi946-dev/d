@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disaster Preparedness</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:#0b5ed7;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#003366;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:45px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:30px 0;
+}
+
+.card-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-around;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    width:300px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,.2);
+    padding:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card h3{
+    color:#0b5ed7;
+    margin-bottom:10px;
+}
+
+ul{
+    margin-left:20px;
+}
+
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+
+button{
+    background:#0b5ed7;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    margin-top:15px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#084298;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Disaster Preparedness</h1>
+<p>Be Prepared • Stay Safe • Save Lives</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#types">Disasters</a>
+<a href="#tips">Preparedness</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+<h1>Prepare Before Disaster Strikes</h1>
+<p>Knowledge and preparation can save lives.</p>
+
+<button onclick="showAlert()">Emergency Tips</button>
+</section>
+
+<div class="container">
+
+<h2 style="text-align:center;margin-bottom:20px;">Types of Disasters</h2>
+
+<div class="card-container" id="types">
+
+<div class="card">
+<h3>🌊 Flood</h3>
+<p>
+Move to higher ground, avoid walking through flood water,
+and keep emergency supplies ready.
+</p>
+</div>
+
+<div class="card">
+<h3>🔥 Fire</h3>
+<p>
+Know emergency exits, use fire extinguishers safely,
+and never use elevators during fire.
+</p>
+</div>
+
+<div class="card">
+<h3>🌍 Earthquake</h3>
+<p>
+Drop, Cover, and Hold On. Stay away from windows
+and heavy furniture.
+</p>
+</div>
+
+<div class="card">
+<h3>🌪 Cyclone</h3>
+<p>
+Stay indoors, secure loose objects,
+and follow official weather warnings.
+</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="container" id="tips">
+
+<h2 style="text-align:center;margin-bottom:20px;">
+Preparedness Checklist
+</h2>
+
+<div class="card">
+
+<ul>
+<li>Emergency First Aid Kit</li>
+<li>Drinking Water (3 Days)</li>
+<li>Non-perishable Food</li>
+<li>Flashlight & Batteries</li>
+<li>Power Bank</li>
+<li>Important Documents</li>
+<li>Emergency Contact Numbers</li>
+<li>Battery Radio</li>
+<li>Medicines</li>
+<li>Emergency Cash</li>
+</ul>
+
+</div>
+
+</div>
+
+<div class="container" id="contact">
+
+<h2 style="text-align:center;margin-bottom:20px;">Emergency Contacts</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Police</h3>
+<p><strong>100</strong></p>
+</div>
+
+<div class="card">
+<h3>Fire Service</h3>
+<p><strong>101</strong></p>
+</div>
+
+<div class="card">
+<h3>Ambulance</h3>
+<p><strong>108</strong></p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Disaster Preparedness Awareness Website</p>
+</footer>
+
+<script>
+
+function showAlert(){
+
+alert(
+"Emergency Preparedness Tips:\n\n" +
+"1. Stay Calm.\n" +
+"2. Follow Official Instructions.\n" +
+"3. Keep an Emergency Kit Ready.\n" +
+"4. Call Emergency Services if Needed.\n" +
+"5. Help Others Safely."
+);
+
+}
+
+</script>
+
+</body>
+</html>
